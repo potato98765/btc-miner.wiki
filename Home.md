@@ -3,4 +3,4 @@
 Here are all the pages in this wiki:
 
 * [Home](https://github.com/potato98765/btc-miner/wiki)
-* Tutorial
+* [Tutorial](https://github.com/potato98765/btc-miner/wiki/Tutorial)
