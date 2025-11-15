@@ -2,5 +2,5 @@
 
 Here are all the pages in this wiki:
 
-* Home
+* [Home](https://github.com/potato98765/btc-miner/wiki)
 * Tutorial
